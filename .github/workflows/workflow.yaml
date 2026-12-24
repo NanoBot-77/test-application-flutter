@@ -58,8 +58,8 @@ jobs:
       # - name: Run unit tests
       #   run: flutter test
 
-      - name: Icon updation
-        run: dart run flutter_launcher_icons
+    #   - name: Icon updation
+    #     run: dart run flutter_launcher_icons
 
       - name: Build Universal Release APK (Android 7 to Android 17)
         run: flutter build apk --release
